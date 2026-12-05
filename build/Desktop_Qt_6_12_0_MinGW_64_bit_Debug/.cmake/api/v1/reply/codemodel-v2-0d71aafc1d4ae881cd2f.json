@@ -1,0 +1,241 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-17f043396a1fb3c8efb1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "GPFileCryptor",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-cdc1dab9616291af9e25.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-41713a89d022ce978cb9.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-7e9609557b860b680fc4.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-41b5ef002a1936a3e2bb.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-1df99cc94ace8eaa6c1e.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor-Debug-e04d9472cab06337cac6.json",
+					"name" : "appGPFileCryptor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_autogen-Debug-f13563cc7b7fecb65562.json",
+					"name" : "appGPFileCryptor_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_autogen_timestamp_deps-Debug-0b18eb5cf48887347e91.json",
+					"name" : "appGPFileCryptor_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_copy_qml-Debug-07ff0f057c361b443aa9.json",
+					"name" : "appGPFileCryptor_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_copy_res-Debug-99b33f19bc02d5388c5a.json",
+					"name" : "appGPFileCryptor_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_qmlimportscan-Debug-8cb386b57cf5cc570bb4.json",
+					"name" : "appGPFileCryptor_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_qmllint-Debug-48207cedec97d4a59f12.json",
+					"name" : "appGPFileCryptor_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_qmllint_json-Debug-5bfaf0355886008001f9.json",
+					"name" : "appGPFileCryptor_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_qmllint_module-Debug-8c1c8bdaaa22d7bd5c23.json",
+					"name" : "appGPFileCryptor_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_qmlpreview::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_qmlpreview-Debug-70216ee2b1dfffbc4955.json",
+					"name" : "appGPFileCryptor_qmlpreview",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGPFileCryptor_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGPFileCryptor_qmltyperegistration-Debug-2cad4ecc1acd7c26c204.json",
+					"name" : "appGPFileCryptor_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-d9c7218ce05fc6b92dfc.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-3ee0b644658b3147f499.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_finalqtconf_appGPFileCryptor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_finalqtconf_appGPFileCryptor-Debug-20b8ff1318efc0404612.json",
+					"name" : "generate_finalqtconf_appGPFileCryptor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-480bba932d553502c9eb.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appGPFileCryptor_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appGPFileCryptor_aotstats_target-Debug-24760c538345dbfebf17.json",
+					"name" : "module_appGPFileCryptor_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug",
+		"source" : "C:/projects/GPFileCryptor"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

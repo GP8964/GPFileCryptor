@@ -1,0 +1,6 @@
+module GPFileCryptor
+typeinfo appGPFileCryptor.qmltypes
+prefer :/qt/qml/GPFileCryptor/
+Main 254.0 Main.qml
+depends QtQuick
+

@@ -1,0 +1,14 @@
+-rootPath
+C:/projects/GPFileCryptor
+-cmake-output
+-output-file
+C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/qml_imports/appGPFileCryptor_build.cmake
+-importPath
+C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug
+-importPath
+C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/GPFileCryptor
+-importPath
+C:/Qt/6.12.0/mingw_64/qml
+-qrcFiles
+C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/rcc/qmake_GPFileCryptor.qrc
+C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/rcc/appGPFileCryptor_raw_qml_0.qrc

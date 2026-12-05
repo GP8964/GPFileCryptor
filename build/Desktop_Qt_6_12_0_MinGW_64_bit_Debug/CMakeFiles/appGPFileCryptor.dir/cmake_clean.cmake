@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appGPFileCryptor_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_GPFileCryptor.cpp"
+  ".rcc/qmlcache/appGPFileCryptor_Main_qml.cpp"
+  ".rcc/qmlcache/appGPFileCryptor_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appGPFileCryptor_qmlcache_loader.cpp"
+  "CMakeFiles/appGPFileCryptor_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appGPFileCryptor_autogen.dir/ParseCache.txt"
+  "appGPFileCryptor_autogen"
+  "CMakeFiles/appGPFileCryptor.dir/appGPFileCryptor_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/appGPFileCryptor_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/appgpfilecryptor_qmltyperegistrations.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/appgpfilecryptor_qmltyperegistrations.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/rcc/qrc_appGPFileCryptor_raw_qml_0.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/rcc/qrc_appGPFileCryptor_raw_qml_0.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/rcc/qrc_qmake_GPFileCryptor.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/rcc/qrc_qmake_GPFileCryptor.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.rcc/qmlcache/appGPFileCryptor_Main_qml.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.rcc/qmlcache/appGPFileCryptor_Main_qml.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.rcc/qmlcache/appGPFileCryptor_qmlcache_loader.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.rcc/qmlcache/appGPFileCryptor_qmlcache_loader.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/cryptocontroller.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/cryptocontroller.cpp.obj.d"
+  "CMakeFiles/appGPFileCryptor.dir/main.cpp.obj"
+  "CMakeFiles/appGPFileCryptor.dir/main.cpp.obj.d"
+  "GPFileCryptor/appGPFileCryptor.qmltypes"
+  "appGPFileCryptor.exe"
+  "appGPFileCryptor.exe.manifest"
+  "appGPFileCryptor.pdb"
+  "appGPFileCryptor_autogen/mocs_compilation.cpp"
+  "appGPFileCryptor_autogen/timestamp"
+  "appgpfilecryptor_qmltyperegistrations.cpp"
+  "libappGPFileCryptor.dll.a"
+  "meta_types/appGPFileCryptor_json_file_list.txt"
+  "meta_types/appGPFileCryptor_json_file_list.txt.timestamp"
+  "meta_types/qt6appgpfilecryptor_metatypes.json"
+  "meta_types/qt6appgpfilecryptor_metatypes.json.gen"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appGPFileCryptor.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

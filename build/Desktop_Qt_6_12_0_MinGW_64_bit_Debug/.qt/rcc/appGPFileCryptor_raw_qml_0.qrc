@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/GPFileCryptor/">
+    <file alias="Main.qml">C:/projects/GPFileCryptor/Main.qml</file>
+  </qresource>
+</RCC>
+
