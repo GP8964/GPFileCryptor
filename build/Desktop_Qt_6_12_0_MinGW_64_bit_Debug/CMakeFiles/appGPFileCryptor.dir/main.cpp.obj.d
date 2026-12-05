@@ -403,7 +403,7 @@ CMakeFiles/appGPFileCryptor.dir/main.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtQmlIntegration/qqmlintegration.h \
  C:/Qt/6.12.0/mingw_64/include/QtQml/qqmlerror.h \
  C:/Qt/6.12.0/mingw_64/include/QtQml/qqmlabstracturlinterceptor.h \
- C:\projects\GPFileCryptor\CryptoController.h \
+ C:\projects\GPFileCryptor\cryptocontroller.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/QObject \
  C:/Qt/6.12.0/mingw_64/include/QtCore/QFutureWatcher \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qfuturewatcher.h \

@@ -77,6 +77,7 @@ appgpfilecryptor_qmltyperegistrations.cpp: C:/Qt/6.12.0/mingw_64/metatypes/qt6ne
 appgpfilecryptor_qmltyperegistrations.cpp: C:/Qt/6.12.0/mingw_64/metatypes/qt6quick_metatypes.json
 appgpfilecryptor_qmltyperegistrations.cpp: C:/Qt/6.12.0/mingw_64/metatypes/qt6gui_metatypes.json
 appgpfilecryptor_qmltyperegistrations.cpp: C:/Qt/6.12.0/mingw_64/metatypes/qt6opengl_metatypes.json
+appgpfilecryptor_qmltyperegistrations.cpp: C:/Qt/6.12.0/mingw_64/metatypes/qt6concurrent_metatypes.json
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\projects\GPFileCryptor\build\Desktop_Qt_6_12_0_MinGW_64_bit_Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target appGPFileCryptor"
 	call .qt\bin\qt_setup_tool_path.bat C:/Qt/6.12.0/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/GPFileCryptor/appGPFileCryptor.qmltypes --import-name=GPFileCryptor --major-version=254 --minor-version=254 @C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/qmltypes/appGPFileCryptor_foreign_types.txt -o C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/appgpfilecryptor_qmltyperegistrations.cpp C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/meta_types/qt6appgpfilecryptor_metatypes.json
 	C:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/qmltypes

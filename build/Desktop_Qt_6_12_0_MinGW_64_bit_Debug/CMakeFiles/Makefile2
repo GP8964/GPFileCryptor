@@ -97,11 +97,11 @@ clean: CMakeFiles/appGPFileCryptor_autogen.dir/clean
 # Target rules for target CMakeFiles/appGPFileCryptor.dir
 
 # All Build rule for target.
-CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/generate_finalqtconf_appGPFileCryptor.dir/all
-CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/appGPFileCryptor_copy_qml.dir/all
 CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/appGPFileCryptor_copy_res.dir/all
-CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
+CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/appGPFileCryptor_copy_qml.dir/all
+CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/generate_finalqtconf_appGPFileCryptor.dir/all
 CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/appGPFileCryptor_qmlimportscan.dir/all
+CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
 CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/appGPFileCryptor_autogen.dir/all
 CMakeFiles/appGPFileCryptor.dir/all: CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appGPFileCryptor.dir\build.make CMakeFiles/appGPFileCryptor.dir/depend
@@ -599,11 +599,11 @@ CMakeFiles/appGPFileCryptor_qmlimportscan.dir/clean:
 # Target rules for target CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir
 
 # All Build rule for target.
-CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/generate_finalqtconf_appGPFileCryptor.dir/all
-CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/appGPFileCryptor_copy_qml.dir/all
 CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/appGPFileCryptor_copy_res.dir/all
-CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
+CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/appGPFileCryptor_copy_qml.dir/all
+CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/generate_finalqtconf_appGPFileCryptor.dir/all
 CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/appGPFileCryptor_qmlimportscan.dir/all
+CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appGPFileCryptor_autogen_timestamp_deps.dir\build.make CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appGPFileCryptor_autogen_timestamp_deps.dir\build.make CMakeFiles/appGPFileCryptor_autogen_timestamp_deps.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\projects\GPFileCryptor\build\Desktop_Qt_6_12_0_MinGW_64_bit_Debug\CMakeFiles --progress-num= "Built target appGPFileCryptor_autogen_timestamp_deps"

@@ -301,6 +301,15 @@ GPFileCryptor_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 GPFileCryptor_SOURCE_DIR:STATIC=C:/projects/GPFileCryptor
 
+//OpenSSL Crypto import library
+LIB_EAY:FILEPATH=C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/libcrypto.lib
+
+//Path to a file.
+OPENSSL_INCLUDE_DIR:PATH=C:/Program Files/OpenSSL-Win64/include
+
+//Root directory of OpenSSL
+OPENSSL_ROOT_DIR:PATH=C:/Program Files/OpenSSL-Win64
+
 //Additional directories where find(Qt6 ...) host Qt components
 // are searched
 QT_ADDITIONAL_HOST_PACKAGES_PREFIX_PATH:STRING=
@@ -386,6 +395,9 @@ Qt6TaskTree_DIR:PATH=C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6TaskTree
 //The directory containing a CMake configuration file for Qt6.
 Qt6_DIR:PATH=C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6
 
+//Path to a library.
+SSL_EAY:FILEPATH=SSL_EAY-NOTFOUND
+
 //Path to a program.
 Vulkan_GLSLANG_VALIDATOR_EXECUTABLE:FILEPATH=Vulkan_GLSLANG_VALIDATOR_EXECUTABLE-NOTFOUND
 
@@ -400,6 +412,9 @@ Vulkan_LIBRARY:FILEPATH=Vulkan_LIBRARY-NOTFOUND
 
 //Path to a program.
 WINDEPLOYQT_EXECUTABLE:FILEPATH=C:/Qt/6.12.0/mingw_64/bin/windeployqt.exe
+
+//Path to a library.
+_gpfc_openssl_crypto_import:FILEPATH=C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/libcrypto.lib
 
 
 ########################
@@ -574,8 +589,14 @@ CMAKE_STRIP-ADVANCED:INTERNAL=1
 CMAKE_TAPI-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
+//Details about finding OpenSSL
+FIND_PACKAGE_MESSAGE_DETAILS_OpenSSL:INTERNAL=[C:/Program Files/OpenSSL-Win64/lib/VC/x64/MD/libcrypto.lib][C:/Program Files/OpenSSL-Win64/include][cfound components: Crypto ][v4.1.1(3.0)]
 //Test HAVE_STDATOMIC
 HAVE_STDATOMIC:INTERNAL=1
+//ADVANCED property for variable: LIB_EAY
+LIB_EAY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENSSL_INCLUDE_DIR
+OPENSSL_INCLUDE_DIR-ADVANCED:INTERNAL=1
 QTCREATOR_CMAKE_HELPER_DIRECTORY:INTERNAL=C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qtcreator/cmake-helper
 //Qt feature: accept4 (from target Qt6::Core)
 QT_FEATURE_accept4:INTERNAL=OFF
@@ -1427,6 +1448,8 @@ QT_FEATURE_xmlstreamwriter:INTERNAL=ON
 QT_FEATURE_zstd:INTERNAL=OFF
 //Path to the wrapper of the tool commands
 QT_TOOL_COMMAND_WRAPPER_PATH:INTERNAL=C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/.qt/bin/qt_setup_tool_path.bat
+//ADVANCED property for variable: SSL_EAY
+SSL_EAY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: Vulkan_GLSLANG_VALIDATOR_EXECUTABLE
 Vulkan_GLSLANG_VALIDATOR_EXECUTABLE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: Vulkan_GLSLC_EXECUTABLE

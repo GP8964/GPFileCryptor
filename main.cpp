@@ -1,7 +1,7 @@
 #include <QGuiApplication>
 #include <QQmlContext>
 #include <QQmlApplicationEngine>
-#include "CryptoController.h"
+#include "cryptocontroller.h"
 
 int main(int argc, char *argv[])
 {

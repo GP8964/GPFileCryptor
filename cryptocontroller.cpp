@@ -1,4 +1,4 @@
-#include "CryptoController.h"
+#include "cryptocontroller.h"
 
 #include <QCoreApplication>
 #include <QDir>
@@ -18,6 +18,7 @@
 #include <openssl/err.h>
 #include <openssl/evp.h>
 #include <openssl/pem.h>
+#include <openssl/pkcs12.h>
 #include <openssl/rand.h>
 #include <openssl/rsa.h>
 #include <openssl/x509.h>

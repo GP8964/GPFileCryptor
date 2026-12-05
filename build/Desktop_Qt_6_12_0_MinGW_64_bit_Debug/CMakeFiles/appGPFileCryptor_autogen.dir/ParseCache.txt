@@ -372,7 +372,5 @@ C:/projects/GPFileCryptor/cryptocontroller.h
  mdp:C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
  mdp:C:/projects/GPFileCryptor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/appGPFileCryptor_autogen/moc_predefs.h
  mdp:C:/projects/GPFileCryptor/cryptocontroller.h
-C:/projects/GPFileCryptor/x.h
-C:/projects/GPFileCryptor/main.cpp
 C:/projects/GPFileCryptor/cryptocontroller.cpp
-C:/projects/GPFileCryptor/x.cpp
+C:/projects/GPFileCryptor/main.cpp
